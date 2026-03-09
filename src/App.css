@@ -1,0 +1,75 @@
+body {
+  background-color: antiquewhite;
+  height: auto;
+  width: auto;
+  display: flex;
+  justify-content: center;
+}
+
+#total1 {
+  border: 2px solid black;
+  height: 400px;
+  width: 600px;
+}
+.Heading {
+  text-align: center;
+  color: red;
+}
+.btn1 #l {
+  text-decoration: none;
+  color: blue;
+}
+.student-table {
+  /* width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+ 
+
+  font-family: Arial, sans-serif; */
+  margin: 40px;
+  border: 2px solid royalblue;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.student-table th {
+  background-color: #4caf50;
+  color: white;
+}
+
+.student-table a {
+  margin: 0 5px;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: white;
+}
+
+.student-table a:nth-child(1) {
+  background-color: #2196f3;
+}
+
+.student-table a:nth-child(2) {
+  background-color: #ff9800;
+}
+
+.student-table a:nth-child(3) {
+  background-color: #f44336;
+}
+
+#b1 {
+  color: #f44336;
+  background-color: aquamarine;
+  margin: 10px;
+}
+#b2 a {
+  text-decoration: none;
+  color: #f44336;
+  background-color: transparent;
+  background-color: transparent;
+}

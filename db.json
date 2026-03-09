@@ -1,0 +1,17 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "surya",
+      "place": "Hyderabad",
+      "phone": 9676868893
+    },
+    {
+      "id": "3",
+      "name": "krishna",
+      "place": "brudhavan",
+      "phone": 7000008988
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
